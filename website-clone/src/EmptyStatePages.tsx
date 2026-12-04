@@ -20,7 +20,7 @@ import Header from "./components/Header";
 import "./EmptyStatePages.css";
 
 
-function NexoraFooter() {
+export function NexoraFooter() {
   const socials = [
     {
       label: "Instagram",

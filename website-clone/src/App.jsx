@@ -8,6 +8,7 @@ import {
   SignInPage,
   OffersPage
 } from "./EmptyStatePages";
+import { NexoraFooter } from "./EmptyStatePages";
 
 const CATEGORY_DURATION = 10000;
 
@@ -1121,7 +1122,7 @@ function HomePage() {
       <EditSection />
       <SpotlightSection />
       <LaunchOfferSection />
-
+      <NexoraFooter />
     </>
   );
 }
