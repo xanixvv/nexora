@@ -8,7 +8,6 @@ import {
   SignInPage,
   OffersPage
 } from "./EmptyStatePages";
-import Footer from "./components/Footer";
 
 const CATEGORY_DURATION = 10000;
 
@@ -332,8 +331,7 @@ useEffect(() => {
 
     // Start revealing when the text enters the lower part
     // of the screen, and finish after it has moved upward.
-    const startPoint = window.innerHeight * 0.82;
-    const scrollDistance = rect.height + window.innerHeight * 1.2;
+
 
     const progress = Math.max(
   0,
