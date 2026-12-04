@@ -789,53 +789,74 @@
 }
 
 /* =========================================
-   HOMEPAGE HEADER — BLACK
+   HOMEPAGE HEADER — BLACK BACKGROUND
 ========================================= */
 
-.nexora-header.home-header .brand-name,
-.nexora-header.home-header .nav-link,
-.nexora-header.home-header .icon-button,
+.nexora-header.home-header {
+  background: #08080c;
+  color: #ffffff;
+}
+
+/* Logo and brand */
+.nexora-header.home-header .brand-name {
+  color: #ffffff;
+}
+
 .nexora-header.home-header .brand-logo {
+  background: #ffffff;
   color: #111111;
 }
 
-.nexora-header.home-header .brand-logo {
-  border-color: rgba(0, 0, 0, 0.25);
+/* Navigation */
+.nexora-header.home-header .nav-link {
+  color: #ffffff;
 }
 
+.nexora-header.home-header .nav-link:hover,
+.nexora-header.home-header .nav-link.active {
+  color: #ffffff;
+  background: rgba(255,255,255,0.12);
+}
+
+/* Search bar */
 .nexora-header.home-header .search-box {
-  color: #111111;
-  border-color: rgba(0, 0, 0, 0.2);
+  background: #1c1c24;
+  border: 1px solid rgba(255,255,255,0.22);
+  color: #ffffff;
+}
+
+.nexora-header.home-header .search-box svg {
+  color: #ffffff;
 }
 
 .nexora-header.home-header .search-box input {
-  color: #111111;
+  color: #ffffff;
 }
 
 .nexora-header.home-header .search-box input::placeholder {
-  color: rgba(0, 0, 0, 0.5);
+  color: #b9b9c4;
 }
 
+/* Wishlist and cart */
+.nexora-header.home-header .icon-button {
+  color: #ffffff;
+}
+
+.nexora-header.home-header .icon-button:hover {
+  color: #c8b1ff;
+  background: rgba(255,255,255,0.12);
+}
+
+/* Sign in */
 .nexora-header.home-header .signin-button {
-  background: #111111;
-  color: #ffffff;
+  background: #ffffff;
+  color: #111111;
+  border-color: #ffffff;
 }
 
+/* Mobile menu toggle */
 .nexora-header.home-header .mobile-toggle {
-  color: #111111;
-}
-
-/* Other pages — white/light header */
-
-.nexora-header.page-light-header .brand-name,
-.nexora-header.page-light-header .nav-link,
-.nexora-header.page-light-header .icon-button,
-.nexora-header.page-light-header .brand-logo,
-.nexora-header.page-light-header .mobile-toggle {
-  color: #111111;
-}
-
-.nexora-header.page-light-header .signin-button {
-  background: #111111;
   color: #ffffff;
+  background: #1c1c24;
+  border-color: rgba(255,255,255,0.2);
 }
