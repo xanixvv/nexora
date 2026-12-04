@@ -1121,7 +1121,7 @@ function HomePage() {
       <EditSection />
       <SpotlightSection />
       <LaunchOfferSection />
-      <Footer />
+
     </>
   );
 }
