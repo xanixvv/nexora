@@ -1,0 +1,1310 @@
+
+/* ==========================================
+   NEXORA — RESTRUCTURED PREMIUM FOOTER
+========================================== */
+
+.nexora-footer {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  overflow: hidden;
+  padding: 75px 4.8% 25px;
+  background: #080910;
+  color: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+/* TOP LAYOUT */
+
+.footer-main {
+  display: grid;
+  grid-template-columns: 1fr 0.95fr;
+  gap: 9%;
+  width: 100%;
+  position: relative;
+  z-index: 2;
+}
+
+/* LEFT SIDE */
+
+.footer-left {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.footer-kicker {
+  display: block;
+  margin-bottom: 42px;
+  color: #a985ff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 2.5px;
+}
+
+.footer-left h2 {
+  margin: 0;
+  color: #fff;
+  font-size: clamp(39px, 4.1vw, 72px);
+  font-weight: 850;
+  letter-spacing: -3px;
+  line-height: 1.05;
+}
+
+.footer-script {
+  margin: 17px 0 0;
+  color: #a39baa;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(23px, 2.2vw, 34px);
+  font-style: italic;
+}
+
+/* CONTACT DETAILS */
+
+.footer-contact {
+  display: grid;
+  gap: 19px;
+  margin-top: 55px;
+}
+
+.footer-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  color: #aaa6b2;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.footer-contact-item svg {
+  flex-shrink: 0;
+  color: #a985ff;
+  stroke-width: 1.7;
+}
+
+/* SOCIAL BRAND LOGOS */
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.footer-socials a {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #aaa6b2;
+  background: transparent;
+  text-decoration: none;
+  transition:
+    background .25s ease,
+    color .25s ease,
+    transform .25s ease;
+}
+
+.footer-socials a svg {
+  width: 19px;
+  height: 19px;
+  display: block;
+}
+
+.footer-socials a:hover {
+  background: #fff;
+  color: #080910;
+  transform: translateY(-3px);
+}
+
+/* RIGHT SIDE */
+
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+/* EMAIL BOX ON THE RIGHT */
+
+.footer-email-form {
+  width: 100%;
+  height: 68px;
+  padding: 6px 7px 6px 22px;
+  display: flex;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,.24);
+  border-radius: 14px;
+  background: rgba(255,255,255,.035);
+  transition: border-color .25s ease;
+}
+
+.footer-email-form:focus-within {
+  border-color: #a985ff;
+}
+
+.footer-email-form input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+}
+
+.footer-email-form input::placeholder {
+  color: #898492;
+}
+
+.footer-email-form button {
+  width: 54px;
+  height: 54px;
+  flex: 0 0 54px;
+  display: grid;
+  place-items: center;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: #080910;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.footer-email-form button:hover {
+  background: #a985ff;
+  color: #fff;
+  transform: translateX(2px);
+}
+
+/* THREE LINK COLUMNS UNDER EMAIL */
+
+.footer-link-columns {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  margin-top: 65px;
+}
+
+.footer-link-column {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 20px;
+}
+
+.footer-link-column h3 {
+  margin: 0 0 9px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+.footer-link-column a {
+  color: #9995a3;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color .2s ease;
+}
+
+.footer-link-column a:hover {
+  color: #b99aff;
+}
+
+/* CENTRED NEXORA WORDMARK */
+
+.footer-wordmark-area {
+  width: 100%;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 65px;
+  overflow: hidden;
+}
+
+.footer-wordmark {
+  width: 100%;
+  text-align: center;
+  white-space: nowrap;
+  color: transparent;
+  font-size: clamp(150px, 25vw, 390px);
+  font-weight: 950;
+  letter-spacing: -.105em;
+  line-height: .8;
+  background: linear-gradient(
+    to bottom,
+    #fff 15%,
+    #e2e0e8 50%,
+    #777481 100%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  user-select: none;
+}
+
+/* BOTTOM BAR */
+
+.footer-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding-top: 23px;
+  margin-top: 28px;
+  padding-right: 110px;
+  border-top: 1px solid rgba(255,255,255,.12);
+  color: #777481;
+  font-size: 11px;
+}
+
+/* SMALL BACK TO TOP AT FAR RIGHT */
+
+.footer-back-top {
+  position: absolute;
+  right: 4.8%;
+  bottom: 20px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 30px;
+  background: transparent;
+  color: #aaa6b2;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: .25s ease;
+}
+
+.footer-back-top:hover {
+  color: #fff;
+  border-color: #a985ff;
+  background: #9565f5;
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (min-width: 1500px) {
+  .nexora-footer {
+    padding-left: 5%;
+    padding-right: 5%;
+  }
+
+  .footer-main {
+    gap: 10%;
+  }
+
+  .footer-left h2 {
+    font-size: 72px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .footer-main {
+    grid-template-columns: 1fr 1fr;
+    gap: 6%;
+  }
+
+  .footer-left h2 {
+    font-size: clamp(36px, 5vw, 52px);
+  }
+
+  .footer-link-columns {
+    gap: 18px;
+    margin-top: 45px;
+  }
+
+  .footer-link-column {
+    gap: 16px;
+  }
+}
+
+@media (max-width: 700px) {
+  .nexora-footer {
+    min-height: auto;
+    padding: 55px 25px 25px;
+  }
+
+  .footer-main {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .footer-kicker {
+    margin-bottom: 27px;
+  }
+
+  .footer-left h2 {
+    font-size: clamp(37px, 9vw, 53px);
+    letter-spacing: -2px;
+  }
+
+  .footer-contact {
+    margin-top: 38px;
+  }
+
+  .footer-right {
+    gap: 0;
+  }
+
+  .footer-link-columns {
+    margin-top: 45px;
+    gap: 20px;
+  }
+
+  .footer-link-column {
+    gap: 15px;
+  }
+
+  .footer-link-column h3 {
+    font-size: 14px;
+  }
+
+  .footer-link-column a {
+    font-size: 12px;
+  }
+
+  .footer-wordmark-area {
+    padding-top: 90px;
+    margin-top: 0;
+  }
+
+  .footer-wordmark {
+    font-size: 25vw;
+  }
+
+  .footer-bottom {
+    padding-right: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    margin-top: 25px;
+  }
+
+  .footer-back-top {
+    right: 23px;
+    bottom: 20px;
+  }
+}
+
+@media (max-width: 390px) {
+  .footer-link-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 35px;
+  }
+}
+
+
+/* ==========================================
+   NEXORA SIGN IN PAGE
+========================================== */
+
+.signin-page {
+  background: #f5f4f7;
+}
+
+.signin-main {
+  min-height: 720px;
+  padding: 85px 22px 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f4f7;
+}
+
+.signin-card {
+  width: min(100%, 465px);
+  padding: 48px 43px 43px;
+  border: 1px solid rgba(17,17,22,.07);
+  border-radius: 23px;
+  background: #fff;
+  box-shadow: 0 18px 65px rgba(20,16,35,.055);
+  text-align: left;
+}
+
+.signin-logo {
+  width: 54px;
+  height: 54px;
+  margin: 0 auto 27px;
+  display: grid;
+  place-items: center;
+  border-radius: 16px;
+  background: #9565f5;
+  color: #fff;
+  font-size: 31px;
+  font-weight: 900;
+  letter-spacing: -2px;
+  box-shadow: 0 8px 22px rgba(149,101,245,.23);
+}
+
+.signin-card h1 {
+  margin: 0;
+  color: #111116;
+  font-size: 34px;
+  font-weight: 850;
+  letter-spacing: -1.5px;
+  text-align: center;
+}
+
+.signin-subtitle {
+  margin: 11px 0 36px;
+  color: #92909a;
+  font-size: 14px;
+  text-align: center;
+}
+
+.signin-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.signin-form label {
+  margin-bottom: 10px;
+  color: #25232b;
+  font-size: 13px;
+  font-weight: 750;
+}
+
+.signin-form input {
+  width: 100%;
+  height: 53px;
+  padding: 0 16px;
+  border: 1px solid #e3e1e8;
+  border-radius: 10px;
+  outline: none;
+  background: #fff;
+  color: #17151d;
+  font-family: inherit;
+  font-size: 13px;
+  transition: border-color .2s ease, box-shadow .2s ease;
+}
+
+.signin-form input::placeholder {
+  color: #aaa7b1;
+}
+
+.signin-form input:focus {
+  border-color: #9565f5;
+  box-shadow: 0 0 0 3px rgba(149,101,245,.10);
+}
+
+.signin-password-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  margin-top: 23px;
+}
+
+.signin-password-heading label {
+  margin-bottom: 10px;
+}
+
+.signin-password-heading a {
+  margin-bottom: 10px;
+  color: #9565f5;
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.signin-password-heading a:hover {
+  color: #7040d0;
+  text-decoration: underline;
+}
+
+.signin-submit {
+  width: 100%;
+  height: 54px;
+  margin-top: 29px;
+  border: 0;
+  border-radius: 11px;
+  background: #9565f5;
+  color: #fff;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.signin-submit:hover {
+  background: #7d4ce2;
+  transform: translateY(-2px);
+}
+
+.signin-divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 30px 0 25px;
+}
+
+.signin-divider span {
+  height: 1px;
+  flex: 1;
+  background: #e9e7ed;
+}
+
+.signin-create {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin: 0;
+  color: #92909a;
+  font-size: 13px;
+  text-align: center;
+}
+
+.signin-create a {
+  color: #9565f5;
+  font-weight: 750;
+  text-decoration: none;
+}
+
+.signin-create a:hover {
+  color: #7040d0;
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .signin-main {
+    min-height: 620px;
+    padding: 55px 17px 70px;
+  }
+
+  .signin-card {
+    padding: 37px 23px 32px;
+    border-radius: 19px;
+  }
+
+  .signin-card h1 {
+    font-size: 30px;
+  }
+}
+
+
+/* ==========================================
+   SIGN IN — DARK PAGE, WHITE FORM CARD
+========================================== */
+
+.signin-page {
+  background: #080910 !important;
+  flex: 1;
+}
+
+.signin-main {
+  flex: 1;
+  min-height: 620px;
+  padding: 75px 22px 85px;
+  background: #080910 !important;
+}
+
+.signin-card {
+  margin: auto;
+}
+
+.signin-page .nexora-footer {
+  flex-shrink: 0;
+  margin-top: 0;
+}
+
+@media (max-width: 700px) {
+  .signin-main {
+    min-height: 570px;
+    padding: 55px 17px 65px;
+  }
+}
+
+
+/* ==========================================
+   NEXORA — WISHLIST & CART EMPTY STATES
+========================================== */
+
+.empty-page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #080910;
+  color: #fff;
+}
+
+.empty-page > header,
+.empty-page > .site-header,
+.empty-page > .navbar {
+  flex-shrink: 0;
+}
+
+.empty-state-main {
+  width: 100%;
+  flex: 1;
+  min-height: 570px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 85px 24px 100px;
+  background: #080910;
+  text-align: center;
+}
+
+.empty-state-content {
+  width: min(100%, 650px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-icon {
+  width: 82px;
+  height: 82px;
+  margin-bottom: 29px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(169,133,255,.38);
+  border-radius: 50%;
+  color: #a985ff;
+  background: rgba(169,133,255,.07);
+}
+
+.empty-state-icon svg {
+  display: block;
+  color: #a985ff;
+  stroke: currentColor;
+}
+
+.empty-state-content h1 {
+  max-width: 100%;
+  margin: 0;
+  color: #fff;
+  font-size: clamp(30px, 4vw, 43px);
+  font-weight: 850;
+  letter-spacing: -1.7px;
+  line-height: 1.15;
+}
+
+.empty-state-content p {
+  max-width: 470px;
+  margin: 17px 0 30px;
+  color: #9995a3;
+  font-size: 15px;
+  line-height: 1.75;
+}
+
+.empty-primary-button {
+  min-height: 51px;
+  padding: 0 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  border: 1px solid transparent;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 750;
+  text-decoration: none;
+  transition:
+    background .22s ease,
+    color .22s ease,
+    transform .22s ease,
+    box-shadow .22s ease;
+}
+
+.wishlist-signin {
+  min-width: 150px;
+  background: #080910;
+  border-color: rgba(169,133,255,.5);
+}
+
+.wishlist-signin:hover {
+  background: #9565f5;
+  border-color: #9565f5;
+  color: #fff;
+  transform: translateY(-2px);
+}
+
+.cart-explore {
+  background: #9565f5;
+  color: #fff;
+  box-shadow: 0 8px 25px rgba(149,101,245,.2);
+}
+
+.cart-explore:hover {
+  background: #7d4ce2;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 30px rgba(149,101,245,.3);
+}
+
+@media (max-width: 600px) {
+  .empty-state-main {
+    min-height: 510px;
+    padding: 65px 22px 75px;
+  }
+
+  .empty-state-icon {
+    width: 72px;
+    height: 72px;
+  }
+
+  .empty-state-content h1 {
+    font-size: 30px;
+    letter-spacing: -1px;
+  }
+
+  .empty-state-content p {
+    font-size: 14px;
+  }
+}
+
+
+/* ==========================================
+   WHITE CONTENT PAGES — FOOTER STAYS BLACK
+========================================== */
+
+.empty-page,
+.empty-page.signin-page {
+  background: #ffffff !important;
+  color: #111116;
+}
+
+.empty-state-main,
+.signin-main {
+  background: #ffffff !important;
+  color: #111116;
+}
+
+.empty-state-content h1 {
+  color: #111116 !important;
+}
+
+.empty-state-content p {
+  color: #777481 !important;
+}
+
+/* Keep the wishlist and cart icons purple */
+.empty-state-icon {
+  background: #f6f1ff !important;
+  border-color: rgba(149, 101, 245, .3) !important;
+  color: #9565f5 !important;
+}
+
+/* Keep the sign-in card white */
+.signin-card {
+  background: #ffffff !important;
+}
+
+/* Footer remains black on all three pages */
+.empty-page > .nexora-footer {
+  background: #080910 !important;
+  color: #ffffff !important;
+  flex-shrink: 0;
+}
+
+
+/* ==========================================
+   NEXORA — DEALS & PROMOTIONS
+========================================== */
+
+.offers-page {
+  background: #fff !important;
+}
+
+.offers-main {
+  width: 100%;
+  flex: 1;
+  min-height: 650px;
+  padding: 95px 7% 115px;
+  background: #fff;
+}
+
+.offers-heading {
+  max-width: 800px;
+  margin: 0 auto 58px;
+  text-align: center;
+}
+
+.offers-eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #9565f5;
+  font-size: 11px;
+  font-weight: 850;
+  letter-spacing: 2.5px;
+}
+
+.offers-heading h1 {
+  margin: 0;
+  color: #111116;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 900;
+  letter-spacing: -2.5px;
+  line-height: 1.08;
+}
+
+.offers-heading p {
+  margin: 17px 0 0;
+  color: #85818e;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.offers-grid {
+  width: min(100%, 1060px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.offer-card {
+  min-width: 0;
+  padding: 34px 32px 27px;
+  border: 1px solid #e9e6ef;
+  border-radius: 19px;
+  background: #fff;
+  box-shadow: 0 12px 40px rgba(20,16,35,.045);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(20,16,35,.09);
+}
+
+.offer-badge {
+  width: fit-content;
+  min-height: 30px;
+  padding: 0 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  border: 1px solid rgba(149,101,245,.2);
+  border-radius: 7px;
+  background: #f4edff;
+  color: #8251df;
+  font-size: 11px;
+  font-weight: 800;
+}
+
+.offer-card h2 {
+  margin: 25px 0 10px;
+  color: #111116;
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -.8px;
+}
+
+.offer-description {
+  min-height: 48px;
+  margin: 0;
+  color: #85818e;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.offer-minimum {
+  margin: 24px 0 20px;
+  color: #4f4b57;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.offer-code-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 20px;
+  border-top: 1px solid #eae7ef;
+}
+
+.offer-code {
+  min-width: 0;
+  padding: 12px 16px;
+  border: 1px dashed #b99aff;
+  border-radius: 8px;
+  background: #faf8ff;
+  color: #7040d0;
+  font-size: 14px;
+  font-weight: 850;
+  letter-spacing: 1.2px;
+}
+
+.offer-copy-button {
+  min-height: 42px;
+  padding: 0 15px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-shrink: 0;
+  border: 0;
+  border-radius: 9px;
+  background: #9565f5;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.offer-copy-button:hover {
+  background: #7040d0;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 760px) {
+  .offers-main {
+    padding: 70px 22px 85px;
+  }
+
+  .offers-heading {
+    margin-bottom: 38px;
+  }
+
+  .offers-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .offer-card {
+    padding: 28px 23px 23px;
+  }
+}
+
+@media (max-width: 390px) {
+  .offer-code-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .offer-copy-button {
+    width: 100%;
+  }
+}
+
+/* ==========================================
+   NEXORA — WHITE ACCOUNT PAGES
+   DARK FOOTER ONLY
+========================================== */
+
+.empty-page,
+.empty-page.signin-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #fff !important;
+  color: #111116;
+}
+
+/* Main content on wishlist and cart */
+.empty-state-main {
+  position: relative;
+  width: 100%;
+  min-height: 650px;
+  padding: 100px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff !important;
+  color: #111116;
+}
+
+.empty-state-content {
+  width: min(100%, 650px);
+  margin: 0 auto;
+  text-align: center;
+  color: #111116;
+}
+
+.empty-state-content h1 {
+  color: #111116 !important;
+}
+
+.empty-state-content p {
+  color: #777480 !important;
+}
+
+.empty-state-icon {
+  color: #9565f5;
+}
+
+.empty-primary-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 25px;
+  padding: 15px 25px;
+  border: 0;
+  border-radius: 9px;
+  background: #9565f5;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 700;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.empty-primary-button:hover {
+  background: #7d4ce2;
+  transform: translateY(-2px);
+}
+
+/* Sign-in page */
+.signin-page {
+  background: #fff !important;
+}
+
+.signin-main {
+  min-height: 720px;
+  background: #fff !important;
+  color: #111116;
+}
+
+/* Keep the footer dark on every page */
+.empty-page > .nexora-footer {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #080910 !important;
+  color: #fff !important;
+}
+
+/* Prevent global page styles from making footer text dark */
+.nexora-footer h2,
+.nexora-footer h3,
+.nexora-footer .footer-wordmark {
+  color: #fff;
+}
+
+.nexora-footer .footer-contact-item,
+.nexora-footer .footer-link-column a {
+  color: #aaa6b2;
+}
+
+@media (max-width: 700px) {
+  .empty-state-main {
+    min-height: 560px;
+    padding: 75px 22px;
+  }
+
+  .signin-main {
+    min-height: 620px;
+  }
+
+  .empty-page > .nexora-footer {
+    min-height: auto;
+  }
+}
+
+/* Header must remain visible on standalone pages */
+.empty-page > header,
+.empty-page > nav,
+.empty-page > div > header {
+  position: relative;
+  z-index: 1000;
+  visibility: visible;
+  opacity: 1;
+}
+
+
+/* ==========================================
+   NEXORA — DEALS & PROMOTIONS PAGE
+========================================== */
+
+.offers-page {
+  min-height: 100vh;
+  background: #fff !important;
+  color: #111116;
+}
+
+.offers-main {
+  width: 100%;
+  min-height: 650px;
+  padding: 100px 7% 120px;
+  background: #fff;
+}
+
+.offers-heading {
+  max-width: 850px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.offers-heading .section-kicker {
+  display: block;
+  margin-bottom: 18px;
+  color: #9565f5;
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.offers-heading h1 {
+  margin: 0;
+  color: #111116;
+  font-size: clamp(38px, 5vw, 64px);
+  font-weight: 850;
+  letter-spacing: -2.5px;
+}
+
+.offers-heading p {
+  margin: 17px 0 0;
+  color: #898691;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.offers-grid {
+  width: min(100%, 1050px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.offer-card {
+  padding: 34px;
+  border: 1px solid #eae8ef;
+  border-radius: 18px;
+  background: #fff;
+  box-shadow: 0 12px 35px rgba(20, 15, 35, .045);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.offer-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 45px rgba(20, 15, 35, .08);
+}
+
+.offer-badge {
+  width: fit-content;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 12px;
+  border-radius: 7px;
+  background: #f1eaff;
+  color: #8754e9;
+  font-size: 11px;
+  font-weight: 750;
+}
+
+.offer-card h2 {
+  margin: 25px 0 10px;
+  color: #111116;
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -.7px;
+}
+
+.offer-description {
+  min-height: 25px;
+  margin: 0;
+  color: #85818d;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.offer-minimum {
+  margin: 22px 0 0;
+  color: #37333e;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.offer-card-divider {
+  width: 100%;
+  height: 1px;
+  margin: 27px 0 20px;
+  background: #eae8ef;
+}
+
+.offer-code-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.offer-code {
+  flex: 1;
+  padding: 13px 15px;
+  border: 1px dashed #c9b5f7;
+  border-radius: 8px;
+  background: #faf8ff;
+  color: #7443d2;
+  font-size: 15px;
+  font-weight: 850;
+  letter-spacing: 1.5px;
+}
+
+.offer-copy-button {
+  min-height: 45px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #9565f5;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.offer-copy-button:hover {
+  background: #7744dc;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 750px) {
+  .offers-main {
+    padding: 75px 22px 90px;
+  }
+
+  .offers-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .offer-card {
+    padding: 27px 23px;
+  }
+}
+
+@media (max-width: 420px) {
+  .offer-code-row {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .offer-copy-button {
+    width: 100%;
+  }
+}
+

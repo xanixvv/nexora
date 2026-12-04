@@ -1,0 +1,841 @@
+
+/* ==========================================
+   NEXORA — HEADER
+========================================== */
+
+.nexora-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 22px 3.5%;
+  background: transparent;
+  transition:
+    background .45s ease,
+    color .45s ease,
+    padding .45s ease,
+    box-shadow .45s ease,
+    transform .4s ease,
+    opacity .4s ease;
+}
+
+.nexora-header.header-hidden {
+  transform: translateY(-110%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.header-inner {
+  width: 100%;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+}
+
+/* BRAND */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: white;
+  color: #11101c;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  position: relative;
+  isolation: isolate;
+}
+
+.brand-logo::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: #9669f5;
+  transform: translateY(101%);
+  transition: transform .45s cubic-bezier(.22,1,.36,1);
+  z-index: -1;
+}
+
+.brand:hover .brand-logo::before {
+  transform: translateY(0);
+}
+
+.brand-logo span {
+  font-size: 23px;
+  font-weight: 800;
+  transition: color .3s ease;
+}
+
+.brand:hover .brand-logo span {
+  color: white;
+}
+
+.brand-name {
+  color: white;
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -1.2px;
+}
+
+/* NAVIGATION */
+
+.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 35px;
+  margin-right: auto;
+}
+
+.nav-dropdown {
+  position: relative;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: rgba(255,255,255,.85);
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 12px;
+  background: transparent;
+  cursor: pointer;
+  transition: background .3s ease, color .3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: white;
+  background: rgba(255,255,255,.10);
+  backdrop-filter: blur(18px);
+}
+
+.nav-link svg {
+  transition: transform .3s ease;
+}
+
+.nav-link.active svg {
+  transform: rotate(180deg);
+}
+
+/* ==========================================
+   WHITE SHOP MEGA MENU
+========================================== */
+
+.shop-menu {
+  position: absolute;
+  top: 100%;
+  left: -125px;
+  width: min(1080px, 94vw);
+  padding-top: 16px;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(14px);
+  transition:
+    opacity .3s ease,
+    transform .3s ease,
+    visibility .3s ease;
+  z-index: 1100;
+}
+
+.shop-menu.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.mega-menu-inner {
+  display: grid;
+  grid-template-columns: 1fr 1.08fr;
+  gap: 30px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid rgba(20, 15, 35, .08);
+  border-radius: 22px;
+  box-shadow: 0 28px 80px rgba(12, 8, 25, .20);
+  color: #171520;
+}
+
+/* LEFT SIDE */
+
+.mega-menu-left {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mega-menu-heading {
+  padding: 2px 5px 20px;
+}
+
+.mega-menu-heading > span {
+  color: #9565f5;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: 2px;
+}
+
+.mega-menu-heading h3 {
+  margin: 9px 0 5px;
+  color: #171520;
+  font-size: 25px;
+  font-weight: 850;
+  letter-spacing: -1px;
+}
+
+.mega-menu-heading p {
+  margin: 0;
+  color: #92909a;
+  font-size: 12px;
+}
+
+.mega-category-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 7px;
+}
+
+.mega-category {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  padding: 12px 10px;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #171520;
+  border: 1px solid transparent;
+  transition:
+    background .25s ease,
+    border-color .25s ease,
+    transform .25s ease;
+}
+
+.mega-category:hover,
+.mega-category.selected {
+  background: #f7f3ff;
+  border-color: #eee5ff;
+  transform: translateX(3px);
+}
+
+.mega-category-icon {
+  width: 39px;
+  height: 39px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  border-radius: 11px;
+  background: #f2edff;
+  color: #8755eb;
+  transition: .25s ease;
+}
+
+.mega-category:hover .mega-category-icon,
+.mega-category.selected .mega-category-icon {
+  background: #9565f5;
+  color: #fff;
+}
+
+.mega-category-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.mega-category-text strong {
+  font-size: 12px;
+  font-weight: 800;
+  color: #1b1923;
+}
+
+.mega-category-text small {
+  color: #92909a;
+  font-size: 9px;
+  line-height: 1.4;
+}
+
+.mega-category-arrow {
+  margin-left: auto;
+  flex-shrink: 0;
+  color: #a59eaf;
+  opacity: 0;
+  transform: translate(-4px, 4px);
+  transition: .25s ease;
+}
+
+.mega-category:hover .mega-category-arrow,
+.mega-category.selected .mega-category-arrow {
+  opacity: 1;
+  color: #8755eb;
+  transform: translate(0, 0);
+}
+
+.mega-view-all {
+  margin: auto 5px 0;
+  padding-top: 19px;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #8755eb;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  transition: gap .25s ease;
+}
+
+.mega-view-all:hover {
+  gap: 14px;
+}
+
+/* RIGHT SIDE — ROTATING IMAGES */
+
+.mega-menu-right {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.mega-image-wrap {
+  height: 350px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+  isolation: isolate;
+  background: #eeebf4;
+  animation: megaImageEnter .45s ease both;
+}
+
+@keyframes megaImageEnter {
+  from {
+    opacity: .65;
+    transform: scale(.985);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.mega-image-wrap > img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 1s ease;
+}
+
+.mega-image-wrap:hover > img {
+  transform: scale(1.045);
+}
+
+.mega-image-overlay {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(12, 10, 20, .28) 0%,
+      transparent 35%,
+      rgba(12, 10, 20, .82) 100%
+    );
+}
+
+.mega-image-top {
+  position: absolute;
+  top: 18px;
+  left: 19px;
+  right: 19px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: white;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.3px;
+}
+
+.mega-image-top span:first-child {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.mega-image-top svg {
+  color: #c6a9ff;
+}
+
+.mega-image-content {
+  position: absolute;
+  left: 25px;
+  right: 25px;
+  bottom: 26px;
+  color: white;
+}
+
+.mega-image-content > span {
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  color: rgba(255,255,255,.75);
+}
+
+.mega-image-content h3 {
+  margin: 9px 0 5px;
+  font-size: 35px;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  font-weight: 850;
+  color: #fff;
+}
+
+.mega-image-content p {
+  margin: 0 0 17px;
+  font-size: 12px;
+  color: rgba(255,255,255,.78);
+}
+
+.mega-image-content a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 11px 15px;
+  border-radius: 30px;
+  background: #fff;
+  color: #191522;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: 800;
+  transition: .25s ease;
+}
+
+.mega-image-content a:hover {
+  background: #9565f5;
+  color: white;
+  transform: translateY(-2px);
+}
+
+.mega-image-pagination {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  padding-top: 13px;
+}
+
+.mega-image-pagination button {
+  width: 18px;
+  height: 4px;
+  padding: 0;
+  border: none;
+  border-radius: 5px;
+  background: #ded9e8;
+  cursor: pointer;
+  transition: width .3s ease, background .3s ease;
+}
+
+.mega-image-pagination button.active {
+  width: 34px;
+  background: #9565f5;
+}
+
+/* ==========================================
+   RIGHT SIDE ACTIONS
+========================================== */
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex-shrink: 0;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  width: 260px;
+  padding: 13px 17px;
+  border-radius: 30px;
+  color: rgba(255,255,255,.7);
+  background: rgba(255,255,255,.065);
+  border: 1px solid rgba(255,255,255,.09);
+  transition: all .35s ease;
+}
+
+.search-box:focus-within {
+  width: 285px;
+  background: rgba(255,255,255,.12);
+  border-color: rgba(174,143,255,.5);
+  box-shadow: 0 0 25px rgba(128,84,239,.15);
+}
+
+.search-box input {
+  width: 100%;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 13px;
+}
+
+.search-box input::placeholder {
+  color: rgba(255,255,255,.47);
+}
+
+/* ICON BUTTONS */
+
+.icon-button {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: transparent;
+  border: none;
+  border-radius: 13px;
+  text-decoration: none;
+  transition: all .3s ease;
+}
+
+.icon-button:hover {
+  background: rgba(255,255,255,.11);
+  color: #c8b1ff;
+  transform: translateY(-3px);
+}
+
+.icon-button svg {
+  transition: transform .3s ease;
+}
+
+.icon-button:hover svg {
+  transform: scale(1.12);
+}
+
+/* SIGN IN */
+
+.signin-button {
+  padding: 12px 26px;
+  min-width: 108px;
+  border-radius: 30px;
+  color: #171323;
+  background: #fff;
+  border: 1px solid white;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+  transition: all .35s cubic-bezier(.22,1,.36,1);
+}
+
+.signin-button:hover {
+  color: white;
+  background: #a68aff;
+  border-color: #a68aff;
+  box-shadow: 0 5px 30px rgba(151,112,255,.35);
+  transform: translateY(-2px);
+}
+
+/* ==========================================
+   LIGHT HEADER ON WHITE PAGES
+========================================== */
+
+.nexora-header.is-light,
+.nexora-header.page-light-header {
+  background: rgba(255, 255, 255, .97);
+  backdrop-filter: blur(22px);
+  box-shadow: 0 1px 0 rgba(0, 0, 0, .06);
+}
+
+.nexora-header.is-light .brand-name,
+.nexora-header.is-light .nav-link,
+.nexora-header.is-light .icon-button,
+.nexora-header.page-light-header .brand-name,
+.nexora-header.page-light-header .nav-link,
+.nexora-header.page-light-header .icon-button {
+  color: #11111a;
+}
+
+.nexora-header.is-light .brand-logo,
+.nexora-header.page-light-header .brand-logo {
+  background: #11111a;
+  color: white;
+}
+
+.nexora-header.is-light .search-box,
+.nexora-header.page-light-header .search-box {
+  background: #f3f3f6;
+  border-color: rgba(0, 0, 0, .09);
+  color: #252535;
+}
+
+.nexora-header.is-light .search-box input,
+.nexora-header.page-light-header .search-box input {
+  color: #171721;
+}
+
+.nexora-header.is-light .search-box input::placeholder,
+.nexora-header.page-light-header .search-box input::placeholder {
+  color: #85858f;
+}
+
+.nexora-header.is-light .nav-link:hover,
+.nexora-header.is-light .nav-link.active,
+.nexora-header.page-light-header .nav-link:hover,
+.nexora-header.page-light-header .nav-link.active {
+  color: #11111a;
+  background: rgba(0, 0, 0, .06);
+}
+
+.nexora-header.is-light .icon-button:hover,
+.nexora-header.page-light-header .icon-button:hover {
+  color: #8054ef;
+  background: rgba(0, 0, 0, .06);
+}
+
+.nexora-header.is-light .signin-button,
+.nexora-header.page-light-header .signin-button {
+  background: #11111a;
+  border-color: #11111a;
+  color: white;
+}
+
+.nexora-header.is-light .signin-button:hover,
+.nexora-header.page-light-header .signin-button:hover {
+  background: #9565f5;
+  border-color: #9565f5;
+  color: white;
+}
+
+.nexora-header.is-light .mobile-toggle,
+.nexora-header.page-light-header .mobile-toggle {
+  color: #11111a;
+  border-color: rgba(0, 0, 0, .12);
+  background: #f4f4f6;
+}
+
+/* ==========================================
+   MOBILE NAVIGATION
+========================================== */
+
+.mobile-toggle,
+.mobile-menu {
+  display: none;
+}
+
+@media (max-width: 1200px) {
+  .main-nav {
+    margin-left: 8px;
+  }
+
+  .search-box {
+    width: 190px;
+  }
+
+  .shop-menu {
+    left: -90px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .header-inner {
+    gap: 14px;
+  }
+
+  .main-nav {
+    margin-left: 0;
+  }
+
+  .search-box {
+    width: 155px;
+  }
+
+  .header-actions {
+    gap: 7px;
+  }
+
+  .signin-button {
+    padding: 11px 17px;
+    min-width: 90px;
+  }
+
+  .shop-menu {
+    left: -65px;
+  }
+
+  .mega-menu-inner {
+    gap: 18px;
+    padding: 22px;
+  }
+
+  .mega-image-wrap {
+    height: 320px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nexora-header {
+    padding: 17px 5%;
+  }
+
+  .main-nav,
+  .header-actions {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: grid;
+    place-items: center;
+    color: white;
+    background: rgba(255,255,255,.08);
+    border: 1px solid rgba(255,255,255,.12);
+    border-radius: 12px;
+    width: 42px;
+    height: 42px;
+    cursor: pointer;
+  }
+
+  .mobile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    max-height: calc(100vh - 100px);
+    overflow-y: auto;
+    margin-top: 15px;
+    padding: 16px;
+    background: rgba(255,255,255,.98);
+    backdrop-filter: blur(25px);
+    border: 1px solid rgba(0,0,0,.08);
+    border-radius: 18px;
+    box-shadow: 0 18px 50px rgba(0,0,0,.14);
+  }
+
+  .mobile-shop-heading {
+    padding: 10px 13px 5px;
+    color: #9565f5;
+    font-size: 10px;
+    font-weight: 850;
+    letter-spacing: 1.5px;
+  }
+
+  .mobile-menu a {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    text-decoration: none;
+    color: #171721;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .mobile-menu a svg {
+    color: #9565f5;
+  }
+
+  .mobile-menu a:hover {
+    background: #f2edff;
+  }
+
+  .nexora-header:not(.is-light):not(.page-light-header) .mobile-menu {
+    background: rgba(255,255,255,.98);
+  }
+}
+
+@media (max-width: 500px) {
+  .brand-name {
+    font-size: 22px;
+  }
+
+  .brand-logo {
+    width: 37px;
+    height: 37px;
+  }
+
+  .mobile-menu {
+    padding: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shop-menu,
+  .mega-image-wrap,
+  .mega-image-wrap > img,
+  .mega-category,
+  .mega-category-icon {
+    animation: none;
+    transition: none;
+  }
+}
+
+/* =========================================
+   HOMEPAGE HEADER — BLACK
+========================================= */
+
+.nexora-header.home-header .brand-name,
+.nexora-header.home-header .nav-link,
+.nexora-header.home-header .icon-button,
+.nexora-header.home-header .brand-logo {
+  color: #111111;
+}
+
+.nexora-header.home-header .brand-logo {
+  border-color: rgba(0, 0, 0, 0.25);
+}
+
+.nexora-header.home-header .search-box {
+  color: #111111;
+  border-color: rgba(0, 0, 0, 0.2);
+}
+
+.nexora-header.home-header .search-box input {
+  color: #111111;
+}
+
+.nexora-header.home-header .search-box input::placeholder {
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.nexora-header.home-header .signin-button {
+  background: #111111;
+  color: #ffffff;
+}
+
+.nexora-header.home-header .mobile-toggle {
+  color: #111111;
+}
+
+/* Other pages — white/light header */
+
+.nexora-header.page-light-header .brand-name,
+.nexora-header.page-light-header .nav-link,
+.nexora-header.page-light-header .icon-button,
+.nexora-header.page-light-header .brand-logo,
+.nexora-header.page-light-header .mobile-toggle {
+  color: #111111;
+}
+
+.nexora-header.page-light-header .signin-button {
+  background: #111111;
+  color: #ffffff;
+}
