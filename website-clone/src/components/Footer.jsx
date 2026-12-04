@@ -1,4 +1,4 @@
-import { ArrowUpRight, Instagram, Facebook, Youtube } from "lucide-react";
+import { ArrowUpRight, Instagram } from "lucide-react";
 import "./Footer.css";
 
 export default function Footer() {
@@ -18,9 +18,9 @@ export default function Footer() {
           </p>
 
           <div className="footer-socials">
-            <a href="#" aria-label="Instagram"><Instagram size={18} /></a>
-            <a href="#" aria-label="Facebook"><Facebook size={18} /></a>
-            <a href="#" aria-label="YouTube"><Youtube size={18} /></a>
+            <a href="#" aria-label="Instagram">
+              <Instagram size={18} />
+            </a>
           </div>
         </div>
 
@@ -53,7 +53,10 @@ export default function Footer() {
         <div className="footer-note-column">
           <span className="footer-note-kicker">THE NEXORA STANDARD</span>
           <h3>Less scrolling.<br /><em>More certainty.</em></h3>
-          <p>Carefully curated technology, genuine products and a little more confidence in every purchase.</p>
+          <p>
+            Carefully curated technology, genuine products and
+            a little more confidence in every purchase.
+          </p>
           <a href="/#departments" className="footer-explore-link">
             Explore NEXORA <ArrowUpRight size={16} />
           </a>
@@ -63,7 +66,10 @@ export default function Footer() {
       <div className="footer-bottom">
         <span>© {new Date().getFullYear()} NEXORA. ALL RIGHTS RESERVED.</span>
         <span>CURATED TECHNOLOGY. CONSIDERED DIFFERENTLY.</span>
-        <a href="#top" onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}>
+        <a
+          href="#top"
+          onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+        >
           BACK TO TOP ↑
         </a>
       </div>
